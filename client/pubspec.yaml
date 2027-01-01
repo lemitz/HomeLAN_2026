@@ -28,7 +28,7 @@ dependencies:
   cupertino_icons: ^1.0.6
   
   # Утилиты
-  uuid: ^4.2.1
+  uuid: ^4.6.0
   shared_preferences: ^2.2.2
   flutter_secure_storage: ^9.0.0
   path: ^1.8.3
@@ -39,7 +39,7 @@ dependencies:
   # Файлы и медиа
   file_picker: ^8.0.0
   image_picker: ^1.1.0
-  mime: ^1.0.5
+  mime: ^2.1.0
   
   # Уведомления
   flutter_local_notifications: ^17.0.0
